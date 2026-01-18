@@ -30,8 +30,8 @@ public class HazardBoundaryController : MonoBehaviour
         boundaryRenderer.material.color =
             boundaryRenderer.material.color =
                 distance < hazard.dangerRadius
-                    ? new Color(1f, 0f, 0f, 0.25f)   // red, transparent
-                    : new Color(1f, 1f, 0f, 0.25f);  // yellow, transparent
+                    ? new Color(1f, 0f, 0f, 0.25f)
+                    : new Color(1f, 1f, 0f, 0.25f);
 
     }
 
